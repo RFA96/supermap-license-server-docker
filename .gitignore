@@ -1,0 +1,39 @@
+# Claude Code
+.claude
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Logs
+*.log
+logs/
+
+# Docker
+docker-compose.override.yml
+
+# License files (sensitive)
+*.lic
+licenses/
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+
+# Large binary files (uncomment if needed)
+*.tar.gz

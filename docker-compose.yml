@@ -1,0 +1,17 @@
+version: '3.8'
+
+services:
+  license-server:
+    build: .
+    container_name: supermap-license-server
+    hostname: license-server
+    ports:
+      - "9183:9183"
+    restart: always
+    deploy:
+      resources:
+        limits:
+          cpus: '2.0'
+          memory: 2G
+    environment:
+      - TZ=Asia/Jakarta
